@@ -2,8 +2,7 @@ name: Actualizar Enlace Aleatorio de GitHub
 
 on:
   schedule:
-    # Programado a las 08:30 AM hora peninsular en horario de verano
-    - cron: '30 4 * * *' 
+    - cron: '43 1 * * *' 
   workflow_dispatch: 
 
 jobs:
